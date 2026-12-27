@@ -1,0 +1,14 @@
+name: FirstCIFile
+on: push
+
+jobs:
+  firstjob
+  run-on: Ubuntu-latest
+
+  steps:
+   - name: Welcome to the file 
+     run: echo 'Welcome to the file'
+   - name: list files
+     run: ls 
+   - name: read readme.md file
+     run: cat /readme.md
