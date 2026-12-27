@@ -9,8 +9,8 @@ jobs:
     - name: Actions use
       uses: actions/checkout@v4
     - name: Welcome to the file 
-      run: echo 'Welcome to the file'
-    - name: list files
-      run: ls 
-    - name: read readme.md file
-      run: cat /readme.md
+      run: |
+       echo 'Welcome to the file'
+       ls
+       cat readme.md
+    
