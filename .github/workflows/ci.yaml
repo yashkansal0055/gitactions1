@@ -6,6 +6,8 @@ jobs:
    runs-on: Ubuntu-latest
 
    steps:
+    - name: Actions use
+      uses: actions/checkout@v4
     - name: Welcome to the file 
       run: echo 'Welcome to the file'
     - name: list files
